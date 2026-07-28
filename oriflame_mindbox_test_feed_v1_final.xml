@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-07-28 12:00">
+  <shop>
+    <name>Oriflame Mindbox Test Feed</name>
+    <company>Oriflame</company>
+    <url>https://www.oriflame.ru</url>
+
+    <categories>
+      <category id="test-products">Тестовые товары</category>
+
+      <category id="16eab9a1-7236-4ca3-9485-fcc5d93f2408">Макияж</category>
+      <category id="8e87f03c-b8a1-474e-9fd2-88fc6e949bd5" parentId="16eab9a1-7236-4ca3-9485-fcc5d93f2408">Губы</category>
+      <category id="d9405449-6b09-48ce-91bc-459dcf00595a" parentId="8e87f03c-b8a1-474e-9fd2-88fc6e949bd5">Помада</category>
+
+      <category id="72c0abf7-b924-4b1d-8686-ce3424e0f3b6">Для волос</category>
+    </categories>
+
+    <offers>
+      <offer id="99045307" available="true">
+        <categoryId>test-products</categoryId>
+        <name>[TEST] Товар со скидкой</name>
+        <price>5049</price>
+        <oldprice>7200</oldprice>
+        <currencyId>RUB</currencyId>
+        <brand>Wellosophy</brand>
+        <description>Тестовое описание товара</description>
+        <param name="ProductNew">0</param>
+        <param name="ProductVolume">525</param>
+        <param name="ProductVolumeUnit">г</param>
+      </offer>
+
+      <offer id="99046664" available="true">
+        <categoryId>test-products</categoryId>
+        <name>[TEST] Товар без скидки</name>
+        <price>1700</price>
+        <currencyId>RUB</currencyId>
+        <brand>Oriflame</brand>
+        <description>Тестовый товар без старой цены</description>
+        <param name="ProductNew">0</param>
+      </offer>
+
+      <offer id="99047973" available="true">
+        <categoryId>test-products</categoryId>
+        <name>[TEST] Товар-новинка</name>
+        <price>1200</price>
+        <currencyId>RUB</currencyId>
+        <brand>THE ONE</brand>
+        <description>Тестовый товар для проверки признака новинки</description>
+        <param name="ProductNew">1</param>
+      </offer>
+
+      <offer id="99046443" available="true">
+        <categoryId>d9405449-6b09-48ce-91bc-459dcf00595a</categoryId>
+        <name>[TEST] Товар с вложенной категорией</name>
+        <price>1500</price>
+        <currencyId>RUB</currencyId>
+        <brand>THE ONE</brand>
+        <description>Тестовый товар для проверки иерархии категорий</description>
+        <param name="ProductNew">0</param>
+      </offer>
+
+      <offer id="99045312" available="true">
+        <categoryId>72c0abf7-b924-4b1d-8686-ce3424e0f3b6</categoryId>
+        <name>[TEST] Товар с объёмом</name>
+        <price>900</price>
+        <currencyId>RUB</currencyId>
+        <brand>Oriflame</brand>
+        <description>Тестовый товар для проверки раздельной передачи объёма и единицы измерения</description>
+        <param name="ProductNew">0</param>
+        <param name="ProductVolume">50</param>
+        <param name="ProductVolumeUnit">мл</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
