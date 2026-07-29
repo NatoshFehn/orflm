@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-07-28 12:00">
+<yml_catalog date="2026-07-28 13:00">
   <shop>
     <name>Oriflame Mindbox Test Feed</name>
     <company>Oriflame</company>
@@ -16,16 +16,16 @@
     </categories>
 
     <offers>
-      <offer id="99045307" available="true">
+      <offer id="99045307" available="false">
         <categoryId>test-products</categoryId>
         <name>[TEST] Товар со скидкой</name>
         <price>5049</price>
-        <oldprice>7200</oldprice>
+        <oldprice>7000</oldprice>
         <currencyId>RUB</currencyId>
         <brand>Wellosophy</brand>
         <description>Тестовое описание товара</description>
         <param name="ProductNew">0</param>
-        <param name="ProductVolume">525</param>
+        <param name="ProductVolume">500</param>
         <param name="ProductVolumeUnit">г</param>
       </offer>
 
@@ -46,7 +46,7 @@
         <currencyId>RUB</currencyId>
         <brand>THE ONE</brand>
         <description>Тестовый товар для проверки признака новинки</description>
-        <param name="ProductNew">1</param>
+        <param name="ProductNew">0</param>
       </offer>
 
       <offer id="99046443" available="true">
