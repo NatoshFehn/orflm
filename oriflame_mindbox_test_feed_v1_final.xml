@@ -32,7 +32,7 @@
       <offer id="99046664" available="true">
         <categoryId>test-products</categoryId>
         <name>[TEST] Товар без скидки</name>
-        <price>1700</price>
+        <price>1800</price>
         <currencyId>RUB</currencyId>
         <picture>https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F46664%2F46664_1.png&amp;MediaId=18966418&amp;Version=3&amp;w=1000&amp;bc=%23f5f5f5&amp;ib=%23f5f5f5&amp;q=90&amp;imageFormat=WebP</picture>
         <brand>Oriflame</brand>
@@ -74,4 +74,3 @@
     </offers>
   </shop>
 </yml_catalog>
-
